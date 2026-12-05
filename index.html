@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spectra Industry Pvt. Ltd. – Li-Fi: Light Up the Future</title>
+<style>
+:root{--bg:#f2f7ff;--fg:#0b1f3f;--mut:#4a5f80;--card:#fff;--bd:#cfe0f7;--ac:#0a7cff;--ac2:#00c2ff;--gold:#ffc83d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#061326;--fg:#e8f1ff;--mut:#9db3d3;--card:#0d2242;--bd:#1b3a6b}}
+:root[data-theme="dark"]{--bg:#061326;--fg:#e8f1ff;--mut:#9db3d3;--card:#0d2242;--bd:#1b3a6b}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;justify-content:space-between;align-items:center;padding:12px 5vw;background:#071a38ee;backdrop-filter:blur(8px);color:#fff}
+nav b{letter-spacing:.12em}nav div a{color:#cfe4ff;text-decoration:none;margin-left:18px;font-size:14px}
+@media(max-width:700px){nav div a:nth-child(n+4){display:none}}
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;padding:60px 5vw 90px;background:radial-gradient(ellipse at 50% 0,#0b4aa8,#041022 70%)}
+.hero h1{font-size:clamp(40px,9vw,92px);margin:10px 0 0;font-style:italic;letter-spacing:.04em}
+.hero .sub{letter-spacing:.35em;font-size:clamp(11px,2vw,16px);opacity:.85}
+.tag{font-size:clamp(16px,3.4vw,30px);letter-spacing:.2em;color:var(--ac2);font-weight:700;margin-top:18px}
+.tag2{letter-spacing:.35em;opacity:.9}
+.lamp{width:min(360px,70vw);margin:20px auto 0;display:block}
+#rain{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.btns{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.b{padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:700;border:2px solid var(--ac2);color:#fff}.b.f{background:linear-gradient(90deg,var(--ac),var(--ac2));border-color:transparent}
+section{padding:60px 5vw;max-width:1150px;margin:auto}
+h2{font-size:clamp(26px,5vw,38px);margin:0 0 6px}h2+p{color:var(--mut);margin:0 0 26px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:20px}.c i{font-size:30px;font-style:normal}.c h3{margin:8px 0 4px;font-size:18px}.c p{margin:0;color:var(--mut);font-size:15px}
+.prob h3{color:#e5484d}.sol h3{color:#12a150}
+.vid{background:#000;border-radius:16px;overflow:hidden;aspect-ratio:16/9;position:relative;border:1px solid var(--bd)}
+video{width:100%;height:100%;display:block;background:#000}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:20px;background:radial-gradient(circle at 50% 20%,#0b4aa8,#041022)}
+.ph label{background:var(--gold);color:#222;padding:10px 20px;border-radius:24px;font-weight:700;cursor:pointer}
+.flow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+.st{flex:1;min-width:200px;text-align:center;position:relative}
+.st .n{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;animation:pl 3.2s infinite}
+.st:nth-child(2) .n{animation-delay:.8s}.st:nth-child(3) .n{animation-delay:1.6s}.st:nth-child(4) .n{animation-delay:2.4s}
+@keyframes pl{0%,70%,100%{box-shadow:0 0 0 0 #00c2ff00}20%{box-shadow:0 0 0 14px #00c2ff55}}
+.demo{background:linear-gradient(135deg,#071a38,#0b3f8a);color:#fff;border-radius:20px;padding:26px;text-align:center}
+.demo input{padding:12px 16px;border-radius:24px;border:0;font-size:16px;width:min(260px,70%)}
+.demo button{padding:12px 22px;border-radius:24px;border:0;background:var(--gold);font-weight:800;cursor:pointer;margin-left:6px}
+#led{width:70px;height:70px;border-radius:50%;margin:20px auto 10px;background:#33415c;transition:.08s}
+#led.on{background:#fff6b8;box-shadow:0 0 40px 18px #ffd54acc}
+#bt{font-family:ui-monospace,Menlo,monospace;word-break:break-all;min-height:24px;color:#9fd3ff}#rx{font-size:20px;font-weight:700;min-height:30px}
+.big{font-size:clamp(34px,6vw,52px);font-weight:800;color:var(--ac)}
+.sdg{color:#fff;border:0}.sdg b{font-size:34px}
+footer{background:#041022;color:#a9bddb;text-align:center;padding:40px 5vw;font-size:14px}footer b{color:#fff}
+</style></head><body>
+<nav><b>SPECTRA</b><div><a href="#about">Problem</a><a href="#video">Video</a><a href="#how">How it works</a><a href="#demo">Live demo</a><a href="#results">Results</a><a href="#sdg">SDGs</a></div></nav>
+<header class="hero"><canvas id="rain"></canvas>
+<div class="sub">THE NATIONAL INSTITUTE OF ENGINEERING · MYSURU · ECE</div>
+<h1>SPECTRA</h1><div class="sub">INDUSTRY PVT. LTD.</div>
+<svg class="lamp" viewBox="0 0 360 300"><defs><linearGradient id="bm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd6ff" stop-opacity=".9"/><stop offset="1" stop-color="#7fd6ff" stop-opacity="0"/></linearGradient></defs>
+<line x1="180" y1="0" x2="180" y2="30" stroke="#789" stroke-width="3"/><path d="M110 70Q180 15 250 70Z" fill="#334a6e"/><ellipse cx="180" cy="72" rx="72" ry="10" fill="#bfeaff"/>
+<polygon points="115,78 245,78 310,300 50,300" fill="url(#bm)"><animate attributeName="opacity" values=".6;1;.6" dur="2.4s" repeatCount="indefinite"/></polygon>
+<text x="180" y="190" text-anchor="middle" font-size="64" font-weight="900" font-style="italic" fill="#fff">Li-Fi</text><text x="180" y="218" text-anchor="middle" font-size="16" fill="#cfe9ff">Visible Light Communication</text></svg>
+<div class="tag">LIGHT UP THE FUTURE.</div><div class="tag2">CONNECT DIFFERENTLY.</div>
+<div class="btns"><a class="b f" href="#demo">Try the live demo</a><a class="b" href="#video">Watch our ad</a></div></header>
+
+<section id="about"><h2>The Problem</h2><p>Wireless demand is growing faster than radio spectrum can handle.</p>
+<div class="g prob"><div class="c"><i>📶</i><h3>Spectrum congestion</h3><p>Radio spectrum congestion and interference.</p></div><div class="c"><i>🔒</i><h3>Security &amp; privacy risks</h3><p>Radio signals pass through walls, leaving wireless networks exposed.</p></div><div class="c"><i>⏱️</i><h3>Limited bandwidth</h3><p>Not enough capacity for growing data demands (IoT, 5G/6G).</p></div><div class="c"><i>🌿</i><h3>Energy &amp; EM pollution</h3><p>Higher energy consumption and electromagnetic pollution.</p></div></div>
+<h2 style="margin-top:48px">Our Solution</h2><p>Use light, which is already everywhere, to carry data.</p>
+<div class="g sol"><div class="c"><i>🔗</i><h3>Li-Fi (VLC)</h3><p>High-speed, secure and interference-free communication.</p></div><div class="c"><i>💡</i><h3>LED + photodetector</h3><p>LEDs as transmitters, LDR/photodiode as receivers.</p></div><div class="c"><i>⚙️</i><h3>Low-cost prototype</h3><p>An energy-efficient prototype for indoor data transfer.</p></div><div class="c"><i>🧱</i><h3>Scalable</h3><p>An alternative to Wi-Fi that supports future 6G ecosystems.</p></div></div></section>
+
+<section id="video"><h2>Watch: Li-Fi, the Speed of Light</h2><p>Our 24-second ad. Load your finished video below.</p>
+<div class="vid"><video id="v" controls playsinline></video>
+<div class="ph" id="ph"><div style="font-size:54px">▶</div><div>Your Li-Fi ad plays here</div><label>Choose video file<input id="vf" type="file" accept="video/*" hidden></label></div></div></section>
+
+<section id="how"><h2>How It Works</h2><p>Four steps from data to light to data.</p>
+<div class="flow"><div class="st c"><div class="n">1</div><h3>Input</h3><p>Data (text / image / file) from a device.</p></div><div class="st c"><div class="n">2</div><h3>Transmit</h3><p>The LED modulates data into visible light (OOK/ASCII).</p></div><div class="st c"><div class="n">3</div><h3>Receive</h3><p>A photodetector (LDR / photodiode) converts light to an electrical signal.</p></div><div class="st c"><div class="n">4</div><h3>Output</h3><p>Data is decoded and displayed at the receiver.</p></div></div></section>
+
+<section id="demo"><h2>Live Demo</h2><p>Type a short message. The light blinks it out as ASCII bits at our prototype’s 350 ms bit time.</p>
+<div class="demo"><input id="tx" maxlength="6" value="HI" aria-label="Message"><button id="go">Transmit</button>
+<div id="led"></div><div id="bt"></div><div id="rx"></div></div></section>
+
+<section id="results"><h2>Prototype Results</h2><p>Measured on our working prototype.</p>
+<div class="g"><div class="c"><div class="big">ASCII / Morse</div><p>Successful transmission of text data.</p></div><div class="c"><div class="big">~<span class="ct" data-n="30">0</span> cm</div><p>Reliable communication range (with LDR).</p></div><div class="c"><div class="big"><span class="ct" data-n="350">0</span> ms</div><p>Stable data link at 350 ms bit time (~2.8 bps).</p></div></div>
+<h2 style="margin-top:48px">Key Benefits</h2><p>&nbsp;</p>
+<div class="g"><div class="c"><i>⚡</i><h3>High speed</h3><p>Potential for Gbps data rates.</p></div><div class="c"><i>🛡️</i><h3>Secure</h3><p>Confined light transmission reduces hacking risk.</p></div><div class="c"><i>🔋</i><h3>Energy efficient</h3><p>Uses existing LED lighting infrastructure.</p></div><div class="c"><i>📡</i><h3>Interference free</h3><p>Works in RF-sensitive areas (hospitals, aircraft, industries).</p></div><div class="c"><i>₹</i><h3>Cost effective</h3><p>Low-cost and easy to implement.</p></div></div>
+<h2 style="margin-top:48px">Who It’s For</h2><p>&nbsp;</p>
+<div class="g"><div class="c"><i>🎓</i><h3>Educational institutions</h3></div><div class="c"><i>🏥</i><h3>Healthcare facilities</h3></div><div class="c"><i>🏢</i><h3>Corporate offices</h3></div><div class="c"><i>🏭</i><h3>Industrial facilities</h3></div><div class="c"><i>🏠</i><h3>Smart buildings &amp; homes</h3></div></div></section>
+
+<section id="sdg"><h2>UN Sustainable Development Goals</h2><p>Where Li-Fi helps.</p>
+<div class="g"><div class="c sdg" style="background:#c5192d"><b>4</b><h3>Quality Education</h3><p style="color:#fff">Enables modern, secure and high-speed learning environments.</p></div><div class="c sdg" style="background:#f26a1b"><b>9</b><h3>Industry, Innovation &amp; Infrastructure</h3><p style="color:#fff">Promotes innovative communication infrastructure for a connected future.</p></div><div class="c sdg" style="background:#f99d26"><b>11</b><h3>Sustainable Cities &amp; Communities</h3><p style="color:#fff">Supports smart, energy-efficient and low-interference urban connectivity.</p></div></div></section>
+
+<footer><b>Spectra Industry Pvt. Ltd.</b><br>Light Up the Future. Connect Differently.<br><br>The National Institute of Engineering (Autonomous, under VTU, Belagavi), Mysuru – 570 008, Karnataka, India<br>Department of Electronics and Communication Engineering · Carve · Create · Conquer</footer>
+<script>
+const $=id=>document.getElementById(id);
+// binary rain
+const cv=$("rain"),cx=cv.getContext("2d");let cols=[];
+function rs(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;cols=Array.from({length:Math.floor(cv.width/22)},()=>Math.random()*cv.height)}
+rs();addEventListener("resize",rs);
+setInterval(()=>{cx.fillStyle="rgba(4,16,34,.15)";cx.fillRect(0,0,cv.width,cv.height);cx.fillStyle="#4fd1ff";cx.font="16px monospace";cols.forEach((y,i)=>{cx.fillText(Math.random()<.5?"0":"1",i*22,y);cols[i]=y>cv.height+Math.random()*900?0:y+22})},90);
+// video
+$("vf").onchange=e=>{const f=e.target.files[0];if(!f)return;try{const v=$("v");v.src=URL.createObjectURL(f);$("ph").style.display="none";v.play().catch(()=>{})}catch(x){}};
+// counters
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target,n=+el.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1200);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(f)})(t0);io.unobserve(el)}}));
+document.querySelectorAll(".ct").forEach(e=>io.observe(e));
+// demo
+let tm=null;
+$("go").onclick=()=>{clearInterval(tm);const s=$("tx").value||"HI",bits=[...s].map(c=>c.charCodeAt(0).toString(2).padStart(8,"0")).join("");let i=0;$("rx").textContent="";
+ tm=setInterval(()=>{if(i>=bits.length){clearInterval(tm);$("led").classList.remove("on");return}
+  $("led").classList.toggle("on",bits[i]=="1");$("bt").innerHTML="<b style='color:#ffd54a'>"+bits.slice(0,i+1)+"</b>"+bits.slice(i+1);i++;
+  if(i%8==0)$("rx").textContent="Received: "+[...bits.slice(0,i).match(/.{8}/g)].map(b=>String.fromCharCode(parseInt(b,2))).join("")},350)};
+</script></body></html>
