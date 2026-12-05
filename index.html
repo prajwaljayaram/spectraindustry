@@ -61,7 +61,7 @@ footer{background:#041022;color:#a9bddb;text-align:center;padding:40px 5vw;font-
 <div class="g sol"><div class="c"><i>🔗</i><h3>Li-Fi (VLC)</h3><p>High-speed, secure and interference-free communication.</p></div><div class="c"><i>💡</i><h3>LED + photodetector</h3><p>LEDs as transmitters, LDR/photodiode as receivers.</p></div><div class="c"><i>⚙️</i><h3>Low-cost prototype</h3><p>An energy-efficient prototype for indoor data transfer.</p></div><div class="c"><i>🧱</i><h3>Scalable</h3><p>An alternative to Wi-Fi that supports future 6G ecosystems.</p></div></div></section>
 
 <section id="video"><h2>Watch: Li-Fi, the Speed of Light</h2><p>Our 24-second ad. Load your finished video below.</p>
-<div class="vid"><video id="v" controls playsinline></video>
+<div class="vid"><video id="v" controls playsinline preload="auto"><source src="lifi-ad.mp4" type="video/mp4"></video>
 <div class="ph" id="ph"><div style="font-size:54px">▶</div><div>Your Li-Fi ad plays here</div><label>Choose video file<input id="vf" type="file" accept="video/*" hidden></label></div></div></section>
 
 <section id="how"><h2>How It Works</h2><p>Four steps from data to light to data.</p>
@@ -90,6 +90,7 @@ function rs(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;cols=Array.from(
 rs();addEventListener("resize",rs);
 setInterval(()=>{cx.fillStyle="rgba(4,16,34,.15)";cx.fillRect(0,0,cv.width,cv.height);cx.fillStyle="#4fd1ff";cx.font="16px monospace";cols.forEach((y,i)=>{cx.fillText(Math.random()<.5?"0":"1",i*22,y);cols[i]=y>cv.height+Math.random()*900?0:y+22})},90);
 // video
+$("v").addEventListener("loadeddata",()=>{$("ph").style.display="none"});
 $("vf").onchange=e=>{const f=e.target.files[0];if(!f)return;try{const v=$("v");v.src=URL.createObjectURL(f);$("ph").style.display="none";v.play().catch(()=>{})}catch(x){}};
 // counters
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target,n=+el.dataset.n,t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1200);el.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(f)})(t0);io.unobserve(el)}}));
